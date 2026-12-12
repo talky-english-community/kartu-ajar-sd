@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b3a55">
+<title>Modul Speaking SD</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Speaking SD">
+<meta name="description" content="Modul speaking SD level Basic: 12 tema, 96 pertemuan, kartu ajar per pertemuan, dan 160 kartu gambar.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">
+    <span class="logo">SD</span>
+    <span class="bt"><b>Modul Speaking</b><small>Basic Elementary · kelas 1–3</small></span>
+  </a>
+  <a class="sembunyi" href="#/kartu">Kartu</a>
+</header>
+<main id="view"></main>
+<nav class="tabs" id="tabs">
+  <a data-tab="tema" href="#/"><b>Tema</b><small>12 tema</small></a>
+  <a data-tab="jadwal" href="#/jadwal/1"><b>Jadwal</b><small>72 pertemuan</small></a>
+  <a data-tab="kartu" href="#/kartu"><b>Kartu</b><small>160 kartu</small></a>
+</nav>
+<div id="overlay" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
